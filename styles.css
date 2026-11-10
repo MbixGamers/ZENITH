@@ -160,6 +160,7 @@ a { color: inherit; text-decoration: none; }
 .core-roles { border-top: 1px solid var(--line); }
 .core-role { min-height: 48px; display: grid; grid-template-columns: 72px 1fr; align-items: center; gap: 12px; border-bottom: 1px solid rgba(255,255,255,.08); color: #858683; font: var(--type-micro) var(--mono); }
 .core-name { display: block; height: 1px; background: linear-gradient(90deg, rgba(255,255,255,.2), transparent); }
+.core-name:not(:empty) { height: auto; background: none; color: #d9dad7; font: 500 14px var(--body); }
 .team-page-about { position: relative; min-height: 240px; display: flex; flex-direction: column; justify-content: center; padding: 48px 8vw; overflow: hidden; border-top: 1px solid var(--line); background: linear-gradient(180deg, #101112, #0b0c0d); }
 .team-page-about > img { position: absolute; right: 8vw; top: 50%; width: 210px; height: 150px; object-fit: contain; opacity: .08; transform: translateY(-50%); }
 .team-page-about .eyebrow, .team-page-about > p:not(.eyebrow) { position: relative; z-index: 1; }
