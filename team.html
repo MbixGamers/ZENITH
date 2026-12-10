@@ -24,7 +24,7 @@
         <span class="brand-caption">MPSTME<br />ROCKETRY TEAM</span>
       </a>
       <nav class="header-nav" aria-label="Main navigation">
-        <a class="header-link about-link" href="./index.html#team">ABOUT US <span aria-hidden="true">↗</span></a>
+        <a class="header-link about-link" href="./about.html">ABOUT US <span aria-hidden="true">↗</span></a>
         <a class="header-link" href="./team.html" aria-current="page">MEET THE TEAM <span aria-hidden="true">↗</span></a>
         <a class="header-link" href="./contact.html">CONTACT US <span aria-hidden="true">↗</span></a>
       </nav>
@@ -73,10 +73,10 @@
           </article>
           <article class="leader-profile dhrumil-profile">
             <div class="leader-photo">
-              <img src="./Dhrumil_Portrait.jpeg" alt="Dhrumil, Team Leader (Deputy) of the ZENITH rocketry team" fetchpriority="high" />
+              <img src="./Dhrumil_Portrait.jpeg" alt="Dhrumil, Deputy Team Leader of the ZENITH rocketry team" fetchpriority="high" />
               <span class="leader-photo-index">02 / LEADERSHIP</span>
             </div>
-            <div class="leader-info"><p class="leader-role">TEAM LEADER (DEPUTY)</p><h3>Dhrumil</h3><p class="leader-specialty">MANUFACTURING LEAD</p><span class="leader-rule"></span></div>
+            <div class="leader-info"><p class="leader-role">DEPUTY TEAM LEADER</p><h3>Dhrumil</h3><p class="leader-specialty">MANUFACTURING LEAD</p><span class="leader-rule"></span></div>
           </article>
           <article class="leader-profile">
             <div class="leader-photo">
@@ -90,43 +90,127 @@
 
       <section class="core-section" aria-labelledby="core-title">
         <div class="core-heading">
-          <p class="eyebrow"><span class="chapter-number">03</span> &nbsp; / &nbsp; ENGINEERING DIVISIONS</p>
+          <p class="eyebrow"><span class="chapter-number">03</span> &nbsp; / &nbsp; TEAM DIVISIONS</p>
           <h2 id="core-title">Core</h2>
         </div>
+        <p class="core-instruction">SELECT A DIVISION TO EXPLORE THE WIDER TEAM</p>
         <div class="core-departments">
           <article class="core-department">
-            <h3>Manufacturing</h3>
-            <div class="core-roles">
-              <div class="core-role"><span>HEAD</span><span class="core-name" aria-label="Name to be announced"></span></div>
-              <div class="core-role"><span>SUB-HEAD</span><span class="core-name" aria-label="Name to be announced"></span></div>
-            </div>
+            <button class="core-department-trigger" type="button" data-department="Manufacturing" data-engineering="true" aria-haspopup="dialog">
+              <span class="core-department-heading"><span class="core-department-kind">ENGINEERING</span><span class="core-department-arrow" aria-hidden="true">↗</span></span>
+              <span class="core-department-name">Manufacturing</span>
+              <span class="core-roles">
+                <span class="core-role"><span>HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+                <span class="core-role"><span>SUB-HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+              </span>
+            </button>
           </article>
           <article class="core-department">
-            <h3>Avionics</h3>
-            <div class="core-roles">
-              <div class="core-role"><span>HEAD</span><span class="core-name" aria-label="Name to be announced"></span></div>
-              <div class="core-role"><span>SUB-HEAD</span><span class="core-name" aria-label="Name to be announced"></span></div>
-            </div>
+            <button class="core-department-trigger" type="button" data-department="Avionics" data-engineering="true" aria-haspopup="dialog">
+              <span class="core-department-heading"><span class="core-department-kind">ENGINEERING</span><span class="core-department-arrow" aria-hidden="true">↗</span></span>
+              <span class="core-department-name">Avionics</span>
+              <span class="core-roles">
+                <span class="core-role"><span>HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+                <span class="core-role"><span>SUB-HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+              </span>
+            </button>
           </article>
           <article class="core-department">
-            <h3>Propulsion</h3>
-            <div class="core-roles">
-              <div class="core-role"><span>HEAD</span><span class="core-name" aria-label="Name to be announced"></span></div>
-              <div class="core-role"><span>SUB-HEAD</span><span class="core-name">Shaurya Mehta</span></div>
-            </div>
+            <button class="core-department-trigger" type="button" data-department="Propulsion" data-engineering="true" aria-haspopup="dialog">
+              <span class="core-department-heading"><span class="core-department-kind">ENGINEERING</span><span class="core-department-arrow" aria-hidden="true">↗</span></span>
+              <span class="core-department-name">Propulsion</span>
+              <span class="core-roles">
+                <span class="core-role"><span>HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+                <span class="core-role"><span>SUB-HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+              </span>
+            </button>
+          </article>
+          <article class="core-department">
+            <button class="core-department-trigger" type="button" data-department="Recovery and Payload Systems (RAPS)" data-engineering="true" aria-haspopup="dialog">
+              <span class="core-department-heading"><span class="core-department-kind">ENGINEERING</span><span class="core-department-arrow" aria-hidden="true">↗</span></span>
+              <span class="core-department-name">Recovery and Payload Systems (RAPS)</span>
+              <span class="core-roles">
+                <span class="core-role"><span>HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+                <span class="core-role"><span>SUB-HEAD</span><span class="core-name">Shaurya Mehta</span></span>
+              </span>
+            </button>
+          </article>
+          <article class="core-department">
+            <button class="core-department-trigger" type="button" data-department="Logistics" data-engineering="false" aria-haspopup="dialog">
+              <span class="core-department-heading"><span class="core-department-kind">NON-ENGINEERING</span><span class="core-department-arrow" aria-hidden="true">↗</span></span>
+              <span class="core-department-name">Logistics</span>
+              <span class="core-roles">
+                <span class="core-role"><span>HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+                <span class="core-role"><span>SUB-HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+              </span>
+            </button>
+          </article>
+          <article class="core-department">
+            <button class="core-department-trigger" type="button" data-department="Admin" data-engineering="false" aria-haspopup="dialog">
+              <span class="core-department-heading"><span class="core-department-kind">NON-ENGINEERING</span><span class="core-department-arrow" aria-hidden="true">↗</span></span>
+              <span class="core-department-name">Admin</span>
+              <span class="core-roles">
+                <span class="core-role"><span>HEAD</span><span class="core-name">Aryaman Karkera</span></span>
+                <span class="core-role"><span>SUB-HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+              </span>
+            </button>
+          </article>
+          <article class="core-department">
+            <button class="core-department-trigger" type="button" data-department="Social Media and Creative Work (SMCW)" data-engineering="false" aria-haspopup="dialog">
+              <span class="core-department-heading"><span class="core-department-kind">NON-ENGINEERING</span><span class="core-department-arrow" aria-hidden="true">↗</span></span>
+              <span class="core-department-name">Social Media and Creative Work (SMCW)</span>
+              <span class="core-roles">
+                <span class="core-role"><span>HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+                <span class="core-role"><span>SUB-HEAD</span><span class="core-name" aria-label="Name to be announced"></span></span>
+              </span>
+            </button>
           </article>
         </div>
+        <dialog class="team-dialog" aria-labelledby="team-dialog-title">
+          <div class="team-dialog-shell">
+            <button class="team-dialog-close" type="button" aria-label="Close team list">×</button>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> ZENITH / DIVISION ROSTER</p>
+            <h2 id="team-dialog-title"></h2>
+            <p class="team-dialog-note">Meet the people behind this division.</p>
+            <div class="team-carousel">
+              <button class="team-carousel-control" type="button" data-team-previous aria-label="Previous team member">←</button>
+              <div class="team-carousel-stage" aria-live="polite">
+                <div class="team-carousel-side" data-team-previous-person></div>
+                <div class="team-carousel-card"></div>
+                <div class="team-carousel-side" data-team-next-person></div>
+              </div>
+              <button class="team-carousel-control" type="button" data-team-next aria-label="Next team member">→</button>
+            </div>
+            <p class="team-carousel-index" aria-live="polite"></p>
+          </div>
+        </dialog>
       </section>
 
       <section class="team-page-about" id="about">
         <img src="./zenith-logo-transparent.png" alt="" aria-hidden="true" />
         <p class="eyebrow"><span class="eyebrow-dot"></span> ENGINEERED TO EXPLORE</p>
         <p>Student-built. Mission-minded.<br />Always looking further.</p>
-        <a href="./index.html#team">ABOUT ZENITH <span aria-hidden="true">↗</span></a>
+        <a href="./about.html">ABOUT ZENITH <span aria-hidden="true">↗</span></a>
       </section>
     </main>
-    <footer class="site-footer"><span>ZENITH ROCKETRY TEAM</span><span>SVKM'S NMIMS MPSTME &nbsp; / &nbsp; MUMBAI, INDIA</span><span>ENGINEERED TO EXPLORE &nbsp; © 2026</span></footer>
+    <footer class="site-footer">
+      <span>ZENITH ROCKETRY TEAM</span><span>SVKM'S NMIMS MPSTME &nbsp; / &nbsp; MUMBAI, INDIA</span><span>ENGINEERED TO EXPLORE &nbsp; © 2026</span>
+      <div class="sponsor-strip" aria-label="Current sponsors">
+        <span class="sponsor-label">SUPPORTED BY</span>
+        <div class="sponsor-marquee">
+          <div class="sponsor-track">
+            <span class="sponsor-item"><img src="./sponsor-solidworks.png" alt="Solidworks" /></span>
+            <span class="sponsor-item"><img src="./sponsor-ansys.png" alt="Ansys" /></span>
+            <span class="sponsor-item"><img src="./sponsor-seco.png" alt="SECO Seals (California)" /></span>
+            <span class="sponsor-item" aria-hidden="true"><img src="./sponsor-solidworks.png" alt="" /></span>
+            <span class="sponsor-item" aria-hidden="true"><img src="./sponsor-ansys.png" alt="" /></span>
+            <span class="sponsor-item" aria-hidden="true"><img src="./sponsor-seco.png" alt="" /></span>
+          </div>
+        </div>
+      </div>
+    </footer>
     <script src="./navigation.js" defer></script>
+    <script src="./team.js" defer></script>
     <script src="./typewriter.js" defer></script>
   </body>
 </html>
