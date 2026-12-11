@@ -27,8 +27,8 @@ if (teamDialog) {
     ],
     'Recovery and Payload Systems (RAPS)': [
       { role: 'SENIOR ENGINEER', name: 'To be announced' },
-      { role: 'JUNIOR ENGINEER', name: 'Rishit Mehta' },
-      { role: 'JUNIOR ENGINEER', name: 'Anmol Purohit' },
+      { role: 'JUNIOR ENGINEER', name: 'Rishit Mehta', photo: './Rishit.jpeg', photoPosition: 'center 34%' },
+      { role: 'JUNIOR ENGINEER', name: 'Anmol Purohit', photo: './Anmol.jpeg', photoPosition: 'center 58%' },
     ],
   };
 
@@ -40,6 +40,7 @@ if (teamDialog) {
       const image = document.createElement('img');
       image.src = member.photo;
       image.alt = decorative ? '' : `Portrait of ${member.name}`;
+      if (member.photoPosition) image.style.objectPosition = member.photoPosition;
       portrait.append(image);
     } else {
       const placeholder = document.createElement('span');
@@ -95,10 +96,15 @@ if (teamDialog) {
 
   document.querySelectorAll('.core-department-trigger').forEach((trigger) => {
     trigger.addEventListener('click', () => {
-      const currentRoles = [...trigger.querySelectorAll('.core-role')].map((row) => ({
-        role: row.children[0].textContent.trim(),
-        name: row.querySelector('.core-name').textContent.trim() || 'To be announced',
-      }));
+      const currentRoles = [...trigger.querySelectorAll('.core-role')].map((row) => {
+        const coreName = row.querySelector('.core-name');
+        return {
+          role: row.children[0].textContent.trim(),
+          name: coreName.textContent.trim() || 'To be announced',
+          photo: coreName.dataset.photo,
+          photoPosition: coreName.dataset.photoPosition,
+        };
+      });
       const departmentLeads = [...document.querySelectorAll('.leader-profile')].flatMap((profile) => {
         const specialty = profile.querySelector('.leader-specialty')?.textContent.trim();
         if (specialty !== `${trigger.dataset.department.toUpperCase()} LEAD`) return [];
