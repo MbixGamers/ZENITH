@@ -19,7 +19,7 @@ if (teamDialog) {
     Avionics: [
       { role: 'SENIOR ENGINEER', name: 'To be announced' },
       { role: 'JUNIOR ENGINEER', name: 'Saharsh B' },
-      { role: 'JUNIOR ENGINEER', name: 'Vedang Mahajan' },
+      { role: 'JUNIOR ENGINEER', name: 'Vedang Mahajan', photo: './Vedang.jpg.jpeg', photoPosition: 'center 18%' },
     ],
     Propulsion: [
       { role: 'SENIOR ENGINEER', name: 'To be announced' },
