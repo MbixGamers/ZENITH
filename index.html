@@ -28,9 +28,23 @@
         <span class="brand-caption">MPSTME<br />ROCKETRY TEAM</span>
       </a>
       <nav class="header-nav" aria-label="Main navigation">
-        <a class="header-link about-link" href="./about.html">ABOUT US <span aria-hidden="true">↗</span></a>
-        <a class="header-link" href="./team.html">MEET THE TEAM <span aria-hidden="true">↗</span></a>
-        <a class="header-link" href="./contact.html">CONTACT US <span aria-hidden="true">↗</span></a>
+        <div class="nav-primary">
+          <a class="header-link about-link" href="./about.html">ABOUT US <span aria-hidden="true">↗</span></a>
+          <a class="header-link" href="./team.html">MEET THE TEAM <span aria-hidden="true">↗</span></a>
+          <a class="header-link" href="./competitions.html">COMPETITIONS <span aria-hidden="true">↗</span></a>
+          <a class="header-link" href="#sponsors">SPONSORSHIP <span aria-hidden="true">↗</span></a>
+          <a class="header-link" href="./contact.html">CONTACT US <span aria-hidden="true">↗</span></a>
+        </div>
+        <details class="nav-more">
+          <summary aria-label="More navigation links"><span class="nav-more-label">MORE</span><span aria-hidden="true">⌄</span></summary>
+          <div class="nav-more-menu">
+            <a href="./about.html">ABOUT US</a>
+            <a href="./team.html">MEET THE TEAM</a>
+            <a href="./competitions.html">COMPETITIONS</a>
+            <a href="#sponsors">SPONSORSHIP</a>
+            <a href="./contact.html">CONTACT US</a>
+          </div>
+        </details>
       </nav>
       <div class="header-utility">
         <a class="university-mark" href="https://engineering.nmims.edu/" aria-label="Mukesh Patel School of Technology Management and Engineering, NMIMS">
@@ -154,23 +168,83 @@
     </main>
     <footer class="site-footer">
       <span>ZENITH ROCKETRY TEAM</span><span>SVKM'S NMIMS MPSTME &nbsp; / &nbsp; MUMBAI, INDIA</span><span>ENGINEERED TO EXPLORE &nbsp; © 2026</span>
-      <div class="sponsor-strip" aria-label="Current sponsors">
+      <div class="sponsor-strip" id="sponsors" aria-label="Current sponsors">
         <span class="sponsor-label">SUPPORTED BY</span>
         <div class="sponsor-marquee">
           <div class="sponsor-track">
-            <span class="sponsor-item"><img src="./sponsor-solidworks.png" alt="Solidworks" /></span>
-            <span class="sponsor-item"><img src="./sponsor-ansys.png" alt="Ansys" /></span>
-            <span class="sponsor-item"><img src="./sponsor-seco.png" alt="SECO Seals (California)" /></span>
+            <a class="sponsor-item" href="https://www.solidworks.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit SOLIDWORKS"><img src="./sponsor-solidworks.png" alt="SOLIDWORKS" /></a>
+            <a class="sponsor-item" href="https://ansys.synopsys.com/en-in" target="_blank" rel="noopener noreferrer" aria-label="Visit Ansys"><img src="./sponsor-ansys.png" alt="Ansys" /></a>
+            <a class="sponsor-item" href="https://secoseals.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit SECO Seals"><img src="./sponsor-seco.png" alt="SECO Seals (California)" /></a>
             <span class="sponsor-item" aria-hidden="true"><img src="./sponsor-solidworks.png" alt="" /></span>
             <span class="sponsor-item" aria-hidden="true"><img src="./sponsor-ansys.png" alt="" /></span>
             <span class="sponsor-item" aria-hidden="true"><img src="./sponsor-seco.png" alt="" /></span>
           </div>
         </div>
+        <button class="sponsor-cta" type="button" aria-haspopup="dialog" aria-controls="sponsor-dialog">Become a Sponsor <span aria-hidden="true">↗</span></button>
       </div>
     </footer>
 
+    <dialog class="sponsor-dialog" id="sponsor-dialog" aria-labelledby="sponsor-dialog-title">
+      <div class="sponsor-dialog-shell">
+        <button class="sponsor-dialog-close" type="button" aria-label="Close sponsorship tiers">×</button>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> PARTNER WITH ZENITH</p>
+        <h2 id="sponsor-dialog-title">Choose your altitude.</h2>
+        <p class="sponsor-dialog-intro">Explore the sponsorship tiers and the visibility each partnership provides.</p>
+        <div class="sponsor-carousel">
+          <button class="sponsor-carousel-control" type="button" data-sponsor-previous aria-label="Select previous sponsorship tier">←</button>
+          <div class="sponsor-podium" aria-label="Sponsorship tiers">
+            <article class="sponsor-tier sponsor-tier-silver" data-tier="silver" role="button" tabindex="0" aria-label="Select Silver sponsorship tier" aria-pressed="false">
+              <span class="sponsor-tier-stars" aria-label="2 stars">★★</span>
+              <p class="sponsor-tier-rank">SILVER TIER</p>
+              <h3>Silver</h3>
+              <p class="sponsor-tier-value">₹0.5 lakh – ₹2 lakh</p>
+              <ul>
+                <li><span>Logo on rocket</span><strong>Near fin</strong></li>
+                <li><span>Social media post</span><strong class="benefit-yes" aria-label="Included">✓</strong></li>
+                <li><span>Official apparel</span><strong>Back</strong></li>
+                <li><span>Logo on website</span><strong class="benefit-yes" aria-label="Included">✓</strong></li>
+                <li><span>Event interviews &amp; press</span><strong class="benefit-no" aria-label="Not included">×</strong></li>
+              </ul>
+            </article>
+            <article class="sponsor-tier sponsor-tier-gold is-selected" data-tier="gold" role="button" tabindex="0" aria-label="Select Gold sponsorship tier" aria-pressed="true">
+              <span class="sponsor-tier-stars" aria-label="3 stars">★★★</span>
+              <p class="sponsor-tier-rank">GOLD TIER</p>
+              <h3>Gold</h3>
+              <p class="sponsor-tier-value">₹2 lakh +</p>
+              <ul>
+                <li><span>Logo on rocket</span><strong>Prominent</strong></li>
+                <li><span>Social media post</span><strong class="benefit-yes" aria-label="Included">✓</strong></li>
+                <li><span>Official apparel</span><strong>Front</strong></li>
+                <li><span>Logo on website</span><strong class="benefit-yes" aria-label="Included">✓</strong></li>
+                <li><span>Event interviews &amp; press</span><strong class="benefit-yes" aria-label="Included">✓</strong></li>
+              </ul>
+            </article>
+            <article class="sponsor-tier sponsor-tier-bronze" data-tier="bronze" role="button" tabindex="0" aria-label="Select Bronze sponsorship tier" aria-pressed="false">
+              <span class="sponsor-tier-stars" aria-label="1 star">★</span>
+              <p class="sponsor-tier-rank">BRONZE TIER</p>
+              <h3>Bronze</h3>
+              <p class="sponsor-tier-value">Below ₹0.5 lakh</p>
+              <ul>
+                <li><span>Logo on rocket</span><strong class="benefit-no" aria-label="Not included">×</strong></li>
+                <li><span>Social media post</span><strong class="benefit-yes" aria-label="Included">✓</strong></li>
+                <li><span>Official apparel</span><strong class="benefit-no" aria-label="Not included">×</strong></li>
+                <li><span>Logo on website</span><strong class="benefit-yes" aria-label="Included">✓</strong></li>
+                <li><span>Event interviews &amp; press</span><strong class="benefit-no" aria-label="Not included">×</strong></li>
+              </ul>
+            </article>
+          </div>
+          <button class="sponsor-carousel-control" type="button" data-sponsor-next aria-label="Select next sponsorship tier">→</button>
+        </div>
+        <div class="sponsor-carousel-footer">
+          <p class="sponsor-carousel-status" aria-live="polite">GOLD TIER &nbsp; / &nbsp; 2 OF 3</p>
+          <a class="sponsor-proceed" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zenith.mpstme%40gmail.com&amp;su=Sponsorship%20enquiry%20-%20Gold%20tier" target="_blank" rel="noopener noreferrer" aria-label="Continue with Gold tier sponsorship enquiry">PROCEED / CONTINUE <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </dialog>
+
     <div class="pointer-reticle" aria-hidden="true"><span></span></div>
     <script src="./navigation.js" defer></script>
+    <script src="./sponsor.js" defer></script>
     <script src="./launch-countdown.js" defer></script>
     <script src="./typewriter.js" defer></script>
     <script type="module" src="./main.js"></script>

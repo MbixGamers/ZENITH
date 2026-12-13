@@ -1,5 +1,11 @@
 const transition = document.querySelector('.page-transition');
 
+document.querySelectorAll('.nav-more').forEach((menu) => {
+  menu.addEventListener('click', (event) => {
+    if (event.target.closest('a')) menu.open = false;
+  });
+});
+
 window.addEventListener('pageshow', () => {
   document.body.classList.remove('is-navigating');
   if (transition) {
