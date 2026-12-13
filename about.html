@@ -48,8 +48,8 @@
         <div class="launch-copy">
           <p class="eyebrow"><span class="chapter-number">01</span> &nbsp; / &nbsp; MISSION CONTROL</p>
           <h2 class="launch-rocket-name" id="launch-title"><span>HYPERION</span> <em>1.0</em></h2>
-          <p>HYPERION 1.0 is scheduled for launch on <time datetime="2027-01-31">31 January 2027</time>. Follow this page for mission updates as they are confirmed.</p>
-          <div class="launch-countdown" data-launch-date="2027-01-31T00:00:00+05:30" aria-label="Countdown to the HYPERION 1.0 launch">
+          <p>The current expected launch date for HYPERION 1.0 is <time datetime="2027-01-31">31 January 2027</time>. The schedule may change as development progresses.</p>
+          <div class="launch-countdown" data-launch-countdown data-launch-date="2027-01-31T00:00:00+05:30" aria-label="Countdown to the HYPERION 1.0 launch">
             <div class="countdown-unit"><span data-launch-days>--</span><small>DAYS</small></div>
             <span class="countdown-separator" aria-hidden="true">:</span>
             <div class="countdown-unit"><span data-launch-hours>--</span><small>HOURS</small></div>
@@ -61,12 +61,14 @@
           <p class="launch-status" data-launch-status role="status">COUNTDOWN TO LAUNCH</p>
         </div>
         <div class="launch-readout-column">
-          <div class="launch-readout" aria-label="Launch update">
-            <span class="launch-readout-mark" aria-hidden="true">01</span>
-            <span class="launch-readout-label">MISSION STATUS</span>
-            <strong>IN DEVELOPMENT</strong>
-            <span class="launch-readout-rule"></span>
-            <span class="launch-readout-coordinate">ZENITH / FLIGHT SYSTEMS</span>
+          <div class="launch-readout" role="group" aria-label="HYPERION 1.0 development status">
+            <img class="launch-readout-rocket" src="./Team Zenith Hyperion 1.0.png" alt="Team Zenith's HYPERION 1.0 rocket design" loading="lazy" decoding="async" />
+            <span class="launch-readout-shade" aria-hidden="true"></span>
+            <div class="launch-readout-copy">
+              <span class="launch-readout-label"><span class="launch-readout-icon" aria-hidden="true">!</span>PROJECT STATUS</span>
+              <strong>IN DEVELOPMENT</strong>
+              <span class="launch-readout-coordinate">HYPERION 1.0</span>
+            </div>
           </div>
           <button class="vehicle-open" type="button" aria-haspopup="dialog" aria-controls="vehicle-dialog">
             <span>KNOW MORE</span><span aria-hidden="true">↗</span>
@@ -150,6 +152,7 @@
       </div>
     </footer>
     <script src="./navigation.js" defer></script>
+    <script src="./launch-countdown.js" defer></script>
     <script src="./about.js" defer></script>
   </body>
 </html>

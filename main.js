@@ -29,6 +29,23 @@ let pointerY = 0;
 let activeChapter = 0;
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+const hyperionFeature = document.querySelector('.hyperion-feature');
+if (hyperionFeature && !reducedMotion) {
+  gsap.fromTo(hyperionFeature.querySelector('.hyperion-copy'), { y: 24, autoAlpha: 0 }, {
+    y: 0,
+    autoAlpha: 1,
+    duration: .85,
+    delay: .12,
+    ease: 'power2.out',
+  });
+  gsap.fromTo(hyperionFeature.querySelector('.hyperion-rocket'), { autoAlpha: 0 }, {
+    autoAlpha: 1,
+    duration: 1.1,
+    delay: .18,
+    ease: 'power1.out',
+  });
+}
+
 const scene = new THREE.Scene();
 scene.background = null;
 const camera = new THREE.PerspectiveCamera(33, innerWidth / innerHeight, .1, 100);
@@ -103,7 +120,7 @@ if (renderer) {
     rocket.rotation.y = -.38;
     gsap.fromTo(rocket.scale, { x: .01, y: .01, z: .01 }, { x: 1, y: 1, z: 1, duration: reducedMotion ? 0 : 1.6, ease: 'power3.out' });
     loader.classList.add('is-hidden');
-    status.textContent = 'FLIGHT VEHICLE ONLINE';
+    status.textContent = 'ILLUSTRATIVE MODEL ONLINE';
     callout.classList.toggle('is-visible', activeChapter > 0);
     calloutOverlay.classList.toggle('is-hidden', activeChapter === 0);
   }, (event) => {
@@ -186,7 +203,7 @@ if (renderer) {
   });
 
   ScrollTrigger.create({
-    trigger: '#top',
+    trigger: '#zenith',
     start: 'top 55%',
     end: 'bottom 50%',
     onEnter: () => setChapter(0),

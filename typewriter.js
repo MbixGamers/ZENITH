@@ -2,7 +2,7 @@ const typewriterTargets = document.querySelectorAll('[data-typewriter]');
 const prefersReducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (!prefersReducedMotion) {
-  for (const target of typewriterTargets) {
+  function startTypewriter(target) {
     const textNodes = [];
     const walker = document.createTreeWalker(target, NodeFilter.SHOW_TEXT);
     while (walker.nextNode()) {
@@ -43,5 +43,30 @@ if (!prefersReducedMotion) {
 
       typeNextCharacter();
     }, delay);
+  }
+
+  const intro = document.querySelector('#zenith');
+  const introTargets = [...typewriterTargets].filter((target) => target.closest('#zenith'));
+  const introTargetSet = new Set(introTargets);
+
+  for (const target of typewriterTargets) {
+    if (!introTargetSet.has(target)) startTypewriter(target);
+  }
+
+  if (intro && introTargets.length) {
+    let started = false;
+    let observer;
+    const startIntroTypewriters = () => {
+      if (started) return;
+      started = true;
+      observer.disconnect();
+      introTargets.forEach(startTypewriter);
+    };
+
+    document.querySelector('.hyperion-scroll-cue')?.addEventListener('click', startIntroTypewriters, { once: true });
+    observer = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) startIntroTypewriters();
+    }, { threshold: .2 });
+    observer.observe(intro);
   }
 }
