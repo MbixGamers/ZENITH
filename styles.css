@@ -172,6 +172,7 @@ a { color: inherit; text-decoration: none; }
 .leader-role { margin: 0 0 6px; color: #949592; font: var(--type-micro) var(--mono); letter-spacing: .08em; }
 .leader-info h3 { margin: 0; color: #f0f0ed; font: 600 29px/1 var(--display); }
 .leader-specialty { margin: 7px 0 0; color: #929390; font: var(--type-micro) var(--mono); letter-spacing: .04em; }
+.dhrumil-profile .leader-specialty { font-size: clamp(7px, 2vw, 10px); letter-spacing: .01em; white-space: nowrap; }
 .leader-rule { display: block; width: 100%; height: 1px; margin-top: 16px; background: linear-gradient(90deg, rgba(255,255,255,.36), transparent); }
 .core-section { padding: 0 8vw 100px; }
 .core-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 22px; border-bottom: 1px solid var(--line); }
@@ -430,6 +431,7 @@ a { color: inherit; text-decoration: none; }
 .sponsor-marquee:hover .sponsor-track { animation-play-state: paused; }
 .sponsor-item { flex: 0 0 clamp(170px, 18vw, 220px); height: 66px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
 .sponsor-item img { display: block; max-width: 100%; max-height: 58px; object-fit: contain; opacity: 1; filter: none; mix-blend-mode: normal; transition: transform .25s ease; }
+.sponsor-item img[src$="Mathworks (MATLAB).png"] { width: 100%; height: 66px; max-height: none; object-fit: cover; }
 .sponsor-item img[src$="sponsor-ansys.png"] { filter: drop-shadow(0 0 1px rgba(255,255,255,.8)); }
 .sponsor-item:hover img { transform: scale(1.05); }
 @keyframes sponsor-scroll { to { transform: translateX(-50%); } }

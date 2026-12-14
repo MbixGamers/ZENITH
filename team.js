@@ -12,13 +12,13 @@ if (teamDialog) {
   let members = [];
   let activeIndex = 0;
   const engineeringRoster = {
-    Manufacturing: [
+    'Design & Manufacturing (DM)': [
       { role: 'SENIOR ENGINEER', name: 'To be announced' },
       { role: 'JUNIOR ENGINEER', name: 'Nathaniel Kumar' },
     ],
     Avionics: [
       { role: 'SENIOR ENGINEER', name: 'To be announced' },
-      { role: 'JUNIOR ENGINEER', name: 'Saharsh B' },
+      { role: 'JUNIOR ENGINEER', name: 'Saharsh B', photo: './saharsh_photo.jpeg', photoPosition: 'center 80%' },
       { role: 'JUNIOR ENGINEER', name: 'Vedang Mahajan', photo: './Vedang.jpg.jpeg', photoPosition: 'center 18%' },
     ],
     Propulsion: [

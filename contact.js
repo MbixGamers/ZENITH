@@ -1,4 +1,4 @@
-const deadline = new Date('2026-10-10T23:59:00+05:30').getTime();
+const deadline = new Date('2026-12-28T23:59:00+05:30').getTime();
 const countdownParts = {
   days: document.querySelector('#countdown-days'),
   hours: document.querySelector('#countdown-hours'),
